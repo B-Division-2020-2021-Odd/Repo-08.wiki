@@ -24,7 +24,7 @@ and mass production of consumer and industrial goods.
 |1|Bluetooth chips|    
 |2|DC Motor|
 |3|Sensor|
-|4|      |
+|4|Adapter|
 |5|      |
 
 
