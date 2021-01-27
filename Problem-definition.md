@@ -4,7 +4,7 @@
 |2|It should be automatic or manual| Automatic |
 |3|What should be it's launching range|5-6m|
 |4|Budget|1000-2000/-|
-|5|Weight capacity|0.5-1 kg|
+|5|Weight capacity|2-3 kg|
 |6|Should it be user friendly|Yes|
 |7|Launching capacity|1|
 |8|Other features|phone operated|
@@ -39,7 +39,7 @@ Desigin an automatic launching machine which should be mobile and user friendly.
 |-----|-----------------------------------|
 |1|Launching range of 5m-6m|
 |2|Budget between 1000-2000/-|
-|3|Weight between 2-3kg|
+|3|Weight between 1-5kg|
 |4|Storage capacity-more than 4 balls|
 |5|Compact in size|
 |6|Battery life of 2 hours|
@@ -47,6 +47,6 @@ Desigin an automatic launching machine which should be mobile and user friendly.
 
 ## Problem definition:-
 
-Design a automatic launching machine which should be mobile and also user friendly.The machine should have a launching range of 5-6m and it should be built within the prescribed budget and it's weight should be between 2-3 kg.
+Design a automatic launching machine which should be mobile and also user friendly.The machine should have a launching range of 5-6m and it should be built within the prescribed budget and it's weight should be between 2-3 kg,Storage capacity of more than 4 balls,Compact in size
 
 
