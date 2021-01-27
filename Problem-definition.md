@@ -50,3 +50,21 @@ Desigin an automatic launching machine which should be mobile and user friendly.
 Design a automatic launching machine which should be mobile and also user friendly.The machine should have a launching range of 5-6m and it should be built within the prescribed budget and it's weight should be between 2-3 kg,Storage capacity of more than 4 balls,Compact in size
 
 
+
+
+# Establish Functions
+
+Step 1:Prepare a list of design functions
+
+
+|Sl.No   |                Functions                                   |
+|--------|------------------------------------------------------------|
+|1|
+|2|
+|3|
+|4|
+|5|
+|6|
+|7|
+
+
