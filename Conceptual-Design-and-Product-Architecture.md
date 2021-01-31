@@ -2,15 +2,12 @@
 
 |Sl.no |Functions                         |
 |------|----------------------------------|
-|1)|On/Off|
-|2)|Storage of the object|
-|3)|Movement|
-|4)|Changing direction of wheels|
-|5)|Changing direction of canon|
-|6)|Indicator|
-|7)|Control using phone|
-|8)|Changing angle of canon|
-|9)|Display the status|
+|1|On/Off|
+|2|Storage of the object|
+|3|Changing direction of canon|
+|4|Indicator|
+|5|Control using phone|
+|6|Display the status|
 
 
 ## 2.2  Function Tree
