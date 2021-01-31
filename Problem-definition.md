@@ -30,6 +30,7 @@ A college is interested to showcase the working principles of a automatic launch
 |2|No.of launches|1|
 |3|Weight of machine|It should be transportable|
 |4|Materials to be used|Must be eco-friendly|
+|5|sensors used|Light sensors and sound sensors|
 
 # Identifying client Objectives
 
