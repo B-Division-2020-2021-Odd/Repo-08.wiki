@@ -26,7 +26,7 @@ A college is interested to showcase the working principles of a automatic launch
 # Basic survey and requirements
 |Slno.|Observation from surveys              |Requirements    |
 |-----|--------------------------------------|----------------|
-|1|Cost|It should be within the given budget|
+|1|Cost|It should be within 1000-2000/-|
 |2|No.of launches|1|
 |3|Weight of machine|It should be transportable|
 |4|Materials to be used|Must be eco-friendly|
