@@ -1,9 +1,5 @@
 # Automatic Launching Bot
 
-
-
-A college is interested to showcase the working principles of a automatic launching bot to their students. In order to fulfill their requirements the automatic launching bot must fulfill certain criteria's like the robot must be small, portable, user friendly etc.
-
 ### Introduction
 
 * A robot is a machine, especially one programmable by a computer which is capable pf carrying out a complex series of actions automatically.
