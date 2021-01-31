@@ -1,14 +1,21 @@
 | Sl.No    |Question as such                        |           Answer                         |Objective/Function/Constraints    |
 |----------|----------------------------------------|------------------------------------------|----------------------------------|
-|1|How compact should the robot be|It must be small|
-|2|It should be automatic or manual| Automatic |
-|3|What should be it's launching range|5-6m|
-|4|Budget|1000-2000/-|
-|5|Weight capacity|0.5-1kg|
-|6|Should it be user friendly|Yes|
-|7|Launching capacity|1|
-|8|Other features|phone operated|
-
+|1|How compact should the robot be|It must be portable|Objective|
+|2|It should be automatic or manual| Automatic |Objective|
+|3|What should be it's launching range|1-2m|Constraint|
+|4|Budget|1000-2000/-|Constraint|
+|5|Weight capacity|Within 0.5kg|Constraint|
+|6|Should it be user friendly|Yes|Objective|
+|7|Launching capacity|1|Constraint|
+|8|Phone operated|Yes|Function|
+|9|Should the machine make less noise|Yes|Objective|
+|10|Should it be made up of non-toxic material|Yes|Objective|
+|11|Should it show ready to launch indicator|Yes|Function|
+|12|Weight of the whole machine|Within 5kg|Constraint|
+|13|Should it indicate after the launch|Yes|Function|
+|14|Should it be direction changeable|Yes|Function|
+|15|Should it have refill indicator|Yes|Function|
+|16|What should be used as indicators|LED Lights and using sounds|Function|
 # Basic survey and requirements
 |Slno.|Observation from surveys              |Requirements    |
 |-----|--------------------------------------|----------------|
