@@ -2,6 +2,8 @@
 
 A college is interested to showcase the working principles of a automatic launching bot to their students. In order to fulfill their requirements the automatic launching bot must fulfill certain criteria's like the robot must be small, portable, user friendly etc.
 
+So we have designed a automatic                 launching robot which launches  
+
 
 
 
