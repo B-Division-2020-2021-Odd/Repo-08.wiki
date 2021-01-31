@@ -36,7 +36,7 @@ Step 1:Prepare a list of design objectives
 |4|Should make less noise|
 |5|should be non-toxic|
 
-## Problem definition version 1.1:
+## Problem definition version 1.1:-
 
 Design an automatic launching machine which should be portable, automatic and user friendly and should make less noise and must be non-toxic.
 
