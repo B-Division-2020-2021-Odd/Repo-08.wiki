@@ -2,7 +2,7 @@
 
 ### Introduction
 
-* A robot is a machine, especially one programmable by a computer which is capable pf carrying out a complex series of actions automatically.
+* A robot is a machine, especially one programmable by a computer which is capable of carrying out a complex series of actions automatically.
 * Robots can be guided by an external control device or the control may be embedded within.
 * The robots are employed for jobs which are too dirty, dangerous or dull to be suitable for humans.
 * The robots are also widely used in manufacturing, assembly and packing, transport, earth and space exploration, surgery, weaponry, laboratory research, 
