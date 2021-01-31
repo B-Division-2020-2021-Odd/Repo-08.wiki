@@ -59,9 +59,9 @@ Step 1:Prepare a list of design functions
 
 |Sl.No   |                Functions                                   |
 |--------|------------------------------------------------------------|
-|1|
-|2|
-|3|
+|1|Phone operating|
+|2|Refill indicator|
+|3|Direction changing|
 |4|
 |5|
 |6|
