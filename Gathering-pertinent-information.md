@@ -21,7 +21,9 @@ and mass production of consumer and industrial goods.
 |2|DC Motor|
 |3|Sensor|
 |4|Adapter|
-|5|      |
+|5|LED lights|
+|6|Speakers|
+
 
 
 
