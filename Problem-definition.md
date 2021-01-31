@@ -1,10 +1,10 @@
 | Sl.No    |Question as such                        |           Answer                         |Objective/Function/Constraints    |
 |----------|----------------------------------------|------------------------------------------|----------------------------------|
-|1|How compact should the robot be|It must be portable|Objective|
+|1|Size of the robot |It must be portable|Objective|
 |2|It should be automatic or manual| Automatic |Objective|
 |3|What should be it's launching range|1-2m|Constraint|
 |4|Budget|1000-2000/-|Constraint|
-|5|Weight capacity|Within 0.5kg|Constraint|
+|5|Weight capacity|at least 0.5kg|Constraint|
 |6|Should it be user friendly|Yes|Objective|
 |7|Launching capacity|1|Constraint|
 |8|Phone operated|Yes|Function|
@@ -20,7 +20,7 @@
 |Slno.|Observation from surveys              |Requirements    |
 |-----|--------------------------------------|----------------|
 |1|Cost|It should be within the given budget|
-|2|No.of launches|1 per second|
+|2|No.of launches|1|
 |3|Weight of machine|It should be transportable|
 |4|Materials to be used|Must be eco-friendly|
 
@@ -30,32 +30,29 @@ Step 1:Prepare a list of design objectives
 
 |Sl.no |Objectives                         |
 |------|-----------------------------------|
-|1|Should be automatic|
-|2|Should be mobile|
+|1|Should be portable|
+|2|Should be automatic|
 |3|Should be user friendly|
-|4|
-|5|
+|4|Should make less noise|
+|5|should be non-toxic|
 
 ## Problem definition version 1.1:
 
-Desigin an automatic launching machine which should be mobile and user friendly.
+Design an automatic launching machine which should be portable, automatic and user friendly and should make less noise and must be non-toxic.
 
 ## Identify constraints
 
 |Sl.no| Constraints                       |
 |-----|-----------------------------------|
-|1|Launching range of 5m-6m|
+|1|Launching range of 1-2m|
 |2|Budget between 1000-2000/-|
-|3|Weight between 1-5kg|
-|4|Storage capacity-more than 4 balls|
-|5|Compact in size|
-|6|Battery life of 2 hours|
-|7|Durable|
+|3|Weight capacity of at least 0.5kg|
+|4|Launching capacity of 1|
+|5|Weight of the whole machine within 5kg|
 
-## Problem definition:-
 
-Design a automatic launching machine which should be mobile and also user friendly.The machine should have a launching range of 5-6m and it should be built within the prescribed budget and it's weight should be between 2-3 kg,Storage capacity of more than 4 balls,Compact in size
-
+## Problem definition version 1.2:-
+Design an automatic launching machine which should be portable, automatic and user friendly and should make less noise and must be non-toxic with a launching range of 1-2m ,budget between 1000-3000/-,weight capacity of at least 0.5kg,launching capacity of 1 and weight of the whole machine should be within 5kg.
 
 
 
@@ -67,11 +64,14 @@ Step 1:Prepare a list of design functions
 |Sl.No   |                Functions                                   |
 |--------|------------------------------------------------------------|
 |1|Phone operating|
-|2|Refill indicator|
-|3|Direction changing|
-|4|
-|5|
-|6|
-|7|
+|2|Ready to launch indicator|
+|3|Indicate after the launch|
+|4|Direction changeable|
+|5|Refill indicator|
+|6|Indication using LED lights and using sounds|
+
+## Problem definition version 1.3:-
+Design an automatic launching machine which should be portable, automatic and user friendly and should make less noise and must be non-toxic with a launching range of 1-2m ,budget between 1000-3000/-,weight capacity of at least 0.5kg,launching capacity of 1 and weight of the whole machine should be within 5kg,It should be phone operated and must have ready to launch indicator and indicate after the launch and must be direction changeable and must have refill indicator,the indications must be done by using LED lights and by using sounds.
+
 
 
