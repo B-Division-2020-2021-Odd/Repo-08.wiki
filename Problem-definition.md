@@ -64,7 +64,7 @@ Design an automatic launching machine which should be portable, automatic and us
 
 
 ## Problem definition version 1.2:-
-Design an automatic launching machine which should be portable, automatic and user friendly and should make less noise and must be non-toxic with a launching range of 1-2m ,budget between 1000-3000/-,storage capacity of at least 4-6 carrom coins,launching capacity of 1 at a time and weight of the whole machine should be within 5kg.
+Design an automatic launching machine which should be portable, automatic and user friendly and should make less noise, must be non-toxic and should launch carrom coinswith a launching range of 1-2m ,budget between 1000-3000/-,storage capacity of at least 4-6 carrom coins, launching capacity of 1 at a time and weight of the whole machine should be within 5kg.
 
 
 
@@ -83,7 +83,7 @@ Step 1:Prepare a list of design functions
 |6|Indication using LED lights and using sounds|
 
 ## Problem definition version 1.3:-
-Design an automatic launching machine which should be portable, automatic and user friendly and should make less noise and must be non-toxic with a launching range of 1-2m ,budget between 1000-3000/-,storage capacity of at least 4-6 carrom coins,launching capacity of 1 at a time and weight of the whole machine should be within 5kg,It should be phone operated and must have ready to launch indicator and indicate after the launch and must be direction changeable and must have refill indicator,the indications must be done by using LED lights and by using sounds.
+Design an automatic launching machine which should be portable, automatic and user friendly and should make less noise, must be non-toxic and should launch carrom coins with a launching range of 1-2m ,budget between 1000-3000/-,storage capacity of at least 4-6 carrom coins, launching capacity of 1 at a time and weight of the whole machine should be within 5kg,It should be phone operated and must have ready to launch indicator and indicate after the launch and must be direction changeable and must have refill indicator, the indications must be done by using LED lights and by using sounds.
 
 
 
