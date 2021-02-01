@@ -23,4 +23,4 @@ and mass production of consumer and industrial goods.
 |4|Adapter|![Adapter](https://5.imimg.com/data5/MA/EC/HU/SELLER-40760216/universal-ac-dc-adaptor-500x500.jpg)
 |5|LED lights|![LED lights](https://cdn.shopify.com/s/files/1/2077/8985/products/replacement-ball-lights-DSC_0316_1005x.jpg?v=1559980340)
 |6|Speakers|![buzzer](https://3.imimg.com/data3/LC/XL/MY-7501313/buzer-assembly-250x250.jpg)
-|7|Carrom coins|![Carrom coins](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3VrUlyOhZYgEHdasRKqWFCfclRASpMSvmKA&usqp=CAU)
+|7|Carrom coins|![Carrom coins](https://n4.sdlcdn.com/imgs/j/k/3/RNY-Carrom-Coins-20-Carrom-SDL705007173-1-8ef31.jpeg)
