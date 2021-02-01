@@ -13,9 +13,9 @@ So we have designed a automatic                 launching robot which launches
 |2|It should be automatic or manual| Automatic |Objective|
 |3|What should be it's launching range|1-2m|Constraint|
 |4|Budget|1000-2000/-|Constraint|
-|5|Weight capacity|at least 0.5kg|Constraint|
+|5|Storage capacity|at least 4-6 carrom coins|Constraint|
 |6|Should it be user friendly|Yes|Objective|
-|7|Launching capacity|1|Constraint|
+|7|Launching capacity|1 at a time|Constraint|
 |8|Phone operated|Yes|Function|
 |9|Should the machine make less noise|Yes|Objective|
 |10|Should it be made up of non-toxic material|Yes|Objective|
@@ -25,6 +25,7 @@ So we have designed a automatic                 launching robot which launches
 |14|Should it be direction changeable|Yes|Function|
 |15|Should it have refill indicator|Yes|Function|
 |16|What should be used as indicators|LED Lights and using sounds|Function|
+|17|What should the machine launch|Carrom coins|objective|
 # Basic survey and requirements
 |Slno.|Observation from surveys              |Requirements    |
 |-----|--------------------------------------|----------------|
@@ -56,13 +57,13 @@ Design an automatic launching machine which should be portable, automatic and us
 |-----|-----------------------------------|
 |1|Launching range of 1-2m|
 |2|Budget between 1000-2000/-|
-|3|Weight capacity of at least 0.5kg|
-|4|Launching capacity of 1|
+|3|Storage capacity of at least 4-6 carrom coins|
+|4|Launching capacity of 1 at a time|
 |5|Weight of the whole machine within 5kg|
 
 
 ## Problem definition version 1.2:-
-Design an automatic launching machine which should be portable, automatic and user friendly and should make less noise and must be non-toxic with a launching range of 1-2m ,budget between 1000-3000/-,weight capacity of at least 0.5kg,launching capacity of 1 and weight of the whole machine should be within 5kg.
+Design an automatic launching machine which should be portable, automatic and user friendly and should make less noise and must be non-toxic with a launching range of 1-2m ,budget between 1000-3000/-,storage capacity of at least 4-6 carrom coins,launching capacity of 1 at a time and weight of the whole machine should be within 5kg.
 
 
 
@@ -81,7 +82,7 @@ Step 1:Prepare a list of design functions
 |6|Indication using LED lights and using sounds|
 
 ## Problem definition version 1.3:-
-Design an automatic launching machine which should be portable, automatic and user friendly and should make less noise and must be non-toxic with a launching range of 1-2m ,budget between 1000-3000/-,weight capacity of at least 0.5kg,launching capacity of 1 and weight of the whole machine should be within 5kg,It should be phone operated and must have ready to launch indicator and indicate after the launch and must be direction changeable and must have refill indicator,the indications must be done by using LED lights and by using sounds.
+Design an automatic launching machine which should be portable, automatic and user friendly and should make less noise and must be non-toxic with a launching range of 1-2m ,budget between 1000-3000/-,storage capacity of at least 4-6 carrom coins,launching capacity of 1 at a time and weight of the whole machine should be within 5kg,It should be phone operated and must have ready to launch indicator and indicate after the launch and must be direction changeable and must have refill indicator,the indications must be done by using LED lights and by using sounds.
 
 
 
