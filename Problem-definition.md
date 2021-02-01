@@ -46,10 +46,11 @@ Step 1:Prepare a list of design objectives
 |3|Should be user friendly|
 |4|Should make less noise|
 |5|should be non-toxic|
+|6|Should launch carrom coins|
 
 ## Problem definition version 1.1:-
 
-Design an automatic launching machine which should be portable, automatic and user friendly and should make less noise and must be non-toxic.
+Design an automatic launching machine which should be portable, automatic and user friendly and should make less noise, must be non-toxic and should launch carrom coins.
 
 ## Identify constraints
 
