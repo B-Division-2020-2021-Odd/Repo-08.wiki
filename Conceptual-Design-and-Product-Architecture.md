@@ -2,13 +2,13 @@
 
 |Sl.no |Functions                         |
 |------|----------------------------------|
-|1|On/Off|
-|2|Storage of the object|
-|3|Changing direction of canon|
-|4|Indicator|
-|5|Control using phone|
-|6|Display the status|
-
+|1|Phone operating|
+|2|Ready to launch indicator|
+|3|Indicate after the launch|
+|4|Direction changeable|
+|5|Refill indicator|
+|6|Indication using LED lights and sounds|
+|7|Machine should have on/off button|
 
 ## 2.2  Function Tree
 
