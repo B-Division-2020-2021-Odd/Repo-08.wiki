@@ -33,9 +33,9 @@ So we have designed a automatic                 launching robot which launches
 |-----|--------------------------------------|----------------|
 |1|Cost|It should be within 1000-2000/-|
 |2|No.of launches|1 at a time|
-|3|Weight of machine|It should be transportable|
-|4|Materials to be used|Must be eco-friendly|
-|5|sensors used|Light sensors and sound sensors|
+|3|Mobility of the machine|It should be transportable|
+|4|Nature of the materials to be used|Must be eco-friendly|
+|5|Sensors used|Light sensors and sound sensors|
 
 # Identifying client Objectives
 
